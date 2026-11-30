@@ -1,0 +1,43 @@
+{
+  "title": "hassanoof",
+  "slug": "hassanoof",
+  "description": "A userChrome.css that gives the URL bar, suggestions dropdown, menus and panels a translucent gradient built from your active Firefox theme, in both light and dark mode. Tabs get rotating colors.",
+  "repository": "https://github.com/hassanmostafaibrahim11/colorful-theme.git",
+  "homepage": "https://github.com/hassanmostafaibrahim11/colorful-theme.git",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/hassanoof-1.png",
+      "alt": "hassanoof screenshot 1"
+    },
+    {
+      "src": "/assets/img/themes/hassanoof-2.png",
+      "alt": "hassanoof screenshot 2"
+    },
+    {
+      "src": "/assets/img/themes/hassanoof-3.png",
+      "alt": "hassanoof screenshot 3"
+    },
+    {
+      "src": "/assets/img/themes/hassanoof-4.png",
+      "alt": "hassanoof screenshot 4"
+    }
+  ],
+  "tags": [
+    "adaptive",
+    "compact",
+    "dark",
+    "gradient",
+    "light",
+    "trnansparent"
+  ],
+  "submitterRole": "author",
+  "status": "published",
+  "catalogIndex": 163,
+  "submittedBy": "hassanmostafaibrahim11",
+  "stats": {
+    "stars": 0,
+    "updatedAt": null,
+    "ownerAvatar": null,
+    "accessible": false
+  }
+}
