@@ -17,12 +17,17 @@
     "v91"
   ],
   "submitterRole": "legacy",
-  "status": "published",
+  "status": "archived",
   "catalogIndex": 47,
   "stats": {
     "stars": 151,
     "updatedAt": "2025-03-12T09:23:50Z",
     "ownerAvatar": "https://avatars.githubusercontent.com/u/72583854?v=4",
     "accessible": true
+  },
+  "retirement": {
+    "reason": "repository-archived",
+    "checkedAt": "2026-12-01T21:28:32.137Z",
+    "details": "Repository is archived by its owner."
   }
 }
