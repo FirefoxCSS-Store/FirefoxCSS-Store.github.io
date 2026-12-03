@@ -1,0 +1,32 @@
+{
+  "title": "WaveFox / WaveFox Nova",
+  "slug": "wavefox-wavefox-nova",
+  "description": "A theme with the ability to change tabs, shadows, tab separators, icons, and much more.",
+  "repository": "https://github.com/QNetITQ/WaveFox",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/wavefox-wavefox-nova-1.png",
+      "alt": "WaveFox / WaveFox Nova screenshot 1"
+    }
+  ],
+  "tags": [
+    "acrylic",
+    "aero",
+    "dark",
+    "light",
+    "mica",
+    "tabs",
+    "transparency",
+    "vibrancy"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100466,
+  "submittedBy": "QNetITQ",
+  "stats": {
+    "stars": 1256,
+    "updatedAt": "2026-12-03T13:14:44Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/85301851?v=4",
+    "accessible": true
+  }
+}
