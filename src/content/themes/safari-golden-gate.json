@@ -1,26 +1,38 @@
 {
-  "title": "Safari Golden Gate",
+  "title": "Safox Golden Gate 2",
   "slug": "safari-golden-gate",
-  "description": "A macOS Safari-inspired Firefox CSS theme with light and dark appearances, compact toolbar pills, Liquid Glass Home widgets, configurable window controls, optional update notifications, and an offline Windows installer. For Firefox 161+ on Windows 10/11.",
+  "description": "Safox Golden Gate 2 brings Liquid Glass to Firefox's native interface, redesigned menus and context menus, three start-page layouts, performance improvements, and bug fixes.",
   "repository": "https://github.com/carlosjrrr/Safari-Golden-Gate",
   "homepage": "https://github.com/carlosjrrr/Safari-Golden-Gate",
   "screenshots": [
     {
-      "src": "/assets/img/themes/safari-golden-gate-v1-1-demo.gif",
-      "alt": "Animated demonstration of Safari Golden Gate in Firefox"
+      "src": "/assets/img/themes/safox-golden-gate-2-safari-light-dark.png",
+      "alt": "Safari start page with shortcuts and recently viewed sites, comparing light and dark appearances"
     },
     {
-      "src": "/assets/img/themes/safari-golden-gate-v1-1-features.png",
-      "alt": "Light and dark toolbar styles, Liquid Glass features, and Golden Gate settings"
+      "src": "/assets/img/themes/safox-golden-gate-2-lock-screen-light-dark.png",
+      "alt": "Lock Screen with live time, date, and profile, comparing light and dark appearances"
+    },
+    {
+      "src": "/assets/img/themes/safox-golden-gate-2-lock-screen-shortcuts-light-dark.png",
+      "alt": "Lock Screen with shortcuts and profile, comparing light and dark appearances"
+    },
+    {
+      "src": "/assets/img/themes/safari-golden-gate-v1-1-demo.gif",
+      "alt": "Animated demonstration of Safari Golden Gate in Firefox"
     }
   ],
   "tags": [
     "animated",
     "compact",
+    "customizable",
     "dark",
+    "home page",
     "light",
     "liquid-glass",
     "macos",
+    "menu",
+    "multiple layouts",
     "oneline",
     "rounded",
     "safari",
@@ -31,8 +43,8 @@
   "catalogIndex": 153,
   "submittedBy": "carlosjrrr",
   "stats": {
-    "stars": 6,
-    "updatedAt": "2026-11-28T03:51:00Z",
+    "stars": 8,
+    "updatedAt": "2026-12-04T22:28:49Z",
     "ownerAvatar": "https://avatars.githubusercontent.com/u/143542190?v=4",
     "accessible": true
   }
