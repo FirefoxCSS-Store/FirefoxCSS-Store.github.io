@@ -1,0 +1,31 @@
+{
+  "title": "NOËL THE CHRISTMAS EDITION",
+  "slug": "noel-the-christmas-edition",
+  "description": "A Christmas-inspired Firefox interface with deep burgundy styling, champagne-gold accents and decorative mistletoe artwork.",
+  "repository": "https://github.com/sudo-apt-Omarion/noel-firefox-css",
+  "homepage": "https://selar.com/0999973472",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/noel-the-christmas-edition-1.png",
+      "alt": "NOËL THE CHRISTMAS EDITION screenshot 1"
+    }
+  ],
+  "tags": [
+    "burgundy",
+    "christmas",
+    "dark",
+    "festive",
+    "gold",
+    "userchrome"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100468,
+  "submittedBy": "sudo-apt-Omarion",
+  "stats": {
+    "stars": 0,
+    "updatedAt": "2026-12-04T18:10:15Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/246322698?v=4",
+    "accessible": true
+  }
+}
