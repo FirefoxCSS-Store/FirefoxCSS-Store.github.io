@@ -1,0 +1,34 @@
+{
+  "title": "Safari AirFox",
+  "slug": "safari-airfox",
+  "description": "A macOS-inspired Liquid Glass theme for Firefox.",
+  "repository": "https://github.com/syhatimer/Safari-AirFox",
+  "homepage": "https://github.com/syhatimer/Safari-AirFox",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/safari-airfox-1.png",
+      "alt": "Safari AirFox screenshot 1"
+    },
+    {
+      "src": "/assets/img/themes/safari-airfox-2.png",
+      "alt": "Safari AirFox screenshot 2"
+    }
+  ],
+  "tags": [
+    "apple",
+    "golden-gate",
+    "liquid-glass",
+    "macos",
+    "safari"
+  ],
+  "submitterRole": "author",
+  "status": "published",
+  "catalogIndex": 166,
+  "submittedBy": "syhatimer",
+  "stats": {
+    "stars": 5,
+    "updatedAt": "2026-12-05T10:02:54Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/331215882?v=4",
+    "accessible": true
+  }
+}
