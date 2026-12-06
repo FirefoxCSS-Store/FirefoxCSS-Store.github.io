@@ -1,0 +1,30 @@
+{
+  "title": "Firefox Subtle UI",
+  "slug": "firefox-subtle-ui",
+  "description": "Theme visually inspired by Vivaldi Subtle.",
+  "repository": "https://github.com/CodeCrafterWorkstation/firefox-subtle-ui",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/firefox-subtle-ui-1.png",
+      "alt": "Firefox Subtle UI screenshot 1"
+    }
+  ],
+  "tags": [
+    "compact",
+    "light",
+    "reduced",
+    "simple",
+    "subtle",
+    "vivaldi"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100475,
+  "submittedBy": "CodeCrafterWorkstation",
+  "stats": {
+    "stars": 0,
+    "updatedAt": "2026-12-06T08:43:08Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/232773576?v=4",
+    "accessible": true
+  }
+}
