@@ -1,0 +1,35 @@
+{
+  "title": "OneLineSafari",
+  "slug": "onelinesafari-477",
+  "description": "Firefox OneLine Safari Style Theme Cloned from FoxOne theme. \nAdded transparency and Bonjourr new tab plugin custom styles.",
+  "repository": "https://github.com/acpuma/firefoxOneLineSafariTheme",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/onelinesafari-477-1.jpg",
+      "alt": "OneLineSafari screenshot 1"
+    },
+    {
+      "src": "/assets/img/themes/onelinesafari-477-2.jpg",
+      "alt": "OneLineSafari screenshot 2"
+    },
+    {
+      "src": "/assets/img/themes/onelinesafari-477-3.png",
+      "alt": "OneLineSafari screenshot 3"
+    }
+  ],
+  "tags": [
+    "oneline",
+    "safari",
+    "transparent"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100477,
+  "submittedBy": "acpuma",
+  "stats": {
+    "stars": 6,
+    "updatedAt": "2026-12-07T07:01:58Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/10362902?v=4",
+    "accessible": true
+  }
+}
