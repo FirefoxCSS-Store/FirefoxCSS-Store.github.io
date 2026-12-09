@@ -1,0 +1,26 @@
+{
+  "title": "thinfox",
+  "slug": "thinfox",
+  "description": "A minimal three-row userChrome.css for Firefox: tabs, navigation and bookmarks, with the clutter stripped out.",
+  "repository": "https://github.com/saturnSam/thinfox",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/thinfox-1.png",
+      "alt": "thinfox screenshot 1"
+    }
+  ],
+  "tags": [
+    "default",
+    "minimal"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100480,
+  "submittedBy": "saturnSam",
+  "stats": {
+    "stars": 0,
+    "updatedAt": "2026-12-09T22:50:27Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/322596188?v=4",
+    "accessible": true
+  }
+}
