@@ -1,0 +1,29 @@
+{
+  "title": "macOs traffic lights",
+  "slug": "macos-traffic-lights",
+  "description": "Window title bar buttons macOs traffic lights themed. If you use a macOs style titlebar on your desktop, your firefox titlebar might look different because it draws it's own, this fixes it!",
+  "repository": "https://github.com/muriloHx/firefox-macos-traffic-lights",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/macos-traffic-lights-1.png",
+      "alt": "macOs traffic lights screenshot 1"
+    },
+    {
+      "src": "/assets/img/themes/macos-traffic-lights-2.png",
+      "alt": "macOs traffic lights screenshot 2"
+    }
+  ],
+  "tags": [
+    "macos"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100482,
+  "submittedBy": "muriloHx",
+  "stats": {
+    "stars": 0,
+    "updatedAt": "2026-12-08T23:21:32Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/178515331?v=4",
+    "accessible": true
+  }
+}
