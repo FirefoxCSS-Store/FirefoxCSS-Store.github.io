@@ -1,0 +1,26 @@
+{
+  "title": "Windows 95",
+  "slug": "windows-95",
+  "description": "A faithful Windows 95-styled theme (does not recreate Internet Explorer)",
+  "repository": "https://github.com/ricewind012/win95-themes",
+  "homepage": "https://github.com/ricewind012/win95-themes/blob/master/docs/firefox.md",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/windows-95-1.png",
+      "alt": "Windows 95 screenshot 1"
+    }
+  ],
+  "tags": [
+    "retro"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100484,
+  "submittedBy": "ricewind012",
+  "stats": {
+    "stars": 194,
+    "updatedAt": "2026-12-10T19:56:05Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/58827198?v=4",
+    "accessible": true
+  }
+}
