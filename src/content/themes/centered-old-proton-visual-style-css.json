@@ -1,0 +1,29 @@
+{
+  "title": "Centered old Proton visual style CSS",
+  "slug": "centered-old-proton-visual-style-css",
+  "description": "Proton style Tabs and centered logo, search and shortcuts. If you are interested in this dark theme, it's TRUE_DARKMODE and you can find it at Firefox visual styles and addons.",
+  "repository": "https://github.com/hanzmeister66/FF_Proton_centered",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/centered-old-proton-visual-style-css-1.png",
+      "alt": "Centered old Proton visual style CSS screenshot 1"
+    }
+  ],
+  "tags": [
+    "centered",
+    "firefox",
+    "proton",
+    "search",
+    "shortcuts"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100487,
+  "submittedBy": "hanzmeister66",
+  "stats": {
+    "stars": 0,
+    "updatedAt": "2026-12-14T18:11:38Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/369092079?v=4",
+    "accessible": true
+  }
+}
