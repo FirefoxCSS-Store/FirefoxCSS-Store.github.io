@@ -1,0 +1,44 @@
+{
+  "title": "Safox Golden Gate",
+  "slug": "safox-golden-gate",
+  "description": "A macOS-inspired Firefox theme with Liquid Glass, Horizon, Focus and Cupertino interfaces, three home layouts, Spotlight search, optional SF Pro, adaptive colours with ATBC, and redesigned menus and context menus.",
+  "repository": "https://github.com/carlosjrrr/Safari-Golden-Gate",
+  "homepage": "https://github.com/carlosjrrr/Safari-Golden-Gate/tree/presentation/safox-store-20261216",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/safox-golden-gate-1.png",
+      "alt": "Safox Golden Gate screenshot 1"
+    },
+    {
+      "src": "/assets/img/themes/safox-golden-gate-2.png",
+      "alt": "Safox Golden Gate screenshot 2"
+    },
+    {
+      "src": "/assets/img/themes/safox-golden-gate-3.png",
+      "alt": "Safox Golden Gate screenshot 3"
+    }
+  ],
+  "tags": [
+    "adaptive",
+    "compact",
+    "customizable",
+    "dark",
+    "light",
+    "liquid-glass",
+    "macos",
+    "multiple layouts",
+    "safari",
+    "spotlight",
+    "windows"
+  ],
+  "submitterRole": "author",
+  "status": "published",
+  "catalogIndex": 173,
+  "submittedBy": "carlosjrrr",
+  "stats": {
+    "stars": 9,
+    "updatedAt": "2026-12-17T01:04:07Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/143542190?v=4",
+    "accessible": true
+  }
+}
