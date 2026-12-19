@@ -1,0 +1,40 @@
+{
+  "title": "ShyFox CSSHacks",
+  "slug": "shyfox-csshacks",
+  "description": "Port of Naezr/ShyFox rebuilt on firefox-csshacks for Firefox 161+ (Nova UI). Minimal layout with 3 auto-hiding panels, Sidebery, a vertical right toolbar, and collapsing window controls.",
+  "repository": "https://github.com/mikhailde/shyfox-csshacks",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/shyfox-csshacks-1.png",
+      "alt": "ShyFox CSSHacks screenshot 1"
+    },
+    {
+      "src": "/assets/img/themes/shyfox-csshacks-2.png",
+      "alt": "ShyFox CSSHacks screenshot 2"
+    },
+    {
+      "src": "/assets/img/themes/shyfox-csshacks-3.png",
+      "alt": "ShyFox CSSHacks screenshot 3"
+    }
+  ],
+  "tags": [
+    "autohide",
+    "dark",
+    "light",
+    "minimal",
+    "nova",
+    "sidebar",
+    "sidebery",
+    "vertical-tabs"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100493,
+  "submittedBy": "mikhailde",
+  "stats": {
+    "stars": 0,
+    "updatedAt": "2026-12-19T16:14:23Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/79425045?v=4",
+    "accessible": true
+  }
+}
