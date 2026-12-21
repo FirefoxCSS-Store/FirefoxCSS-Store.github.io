@@ -18,6 +18,8 @@ The issue-form automation was hardened on 2026-05-15 so user-correctable issue f
 
 GitHub `blob` screenshot links are normalized to include `raw=true` before download so submission automation stores the image rather than the GitHub HTML page.
 
+When screenshot fields contain explicit HTML or Markdown images, only those image URLs are downloaded; otherwise, plain URLs remain supported as a fallback.
+
 ## Observations
 - [entry_point] New theme submissions use the `Submit a theme` GitHub Issue Form #submissions
 - [automation] Complete submission issues become candidate PRs #submissions
@@ -29,6 +31,7 @@ GitHub `blob` screenshot links are normalized to include `raw=true` before downl
 - [issue_closure] Merged submission PRs close their source issue through `close-merged-theme-submission.yml` #issues
 - [hardening] On 2026-05-15, user-correctable issue form errors began exiting as incomplete submissions with a comment and no PR #history
 - [screenshots] GitHub `blob` screenshot URLs receive `raw=true` before download #images
+- [screenshots] Explicit HTML and Markdown image URLs take precedence over other links in screenshot fields #images
 
 ## Relations
 - contributes_to [[Theme Catalog Source of Truth]]
