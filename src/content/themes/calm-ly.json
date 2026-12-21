@@ -1,0 +1,32 @@
+{
+  "title": "Calm-ly",
+  "slug": "calm-ly",
+  "description": "A firefox CSS theme inspired by Firefox Nightly identity and pre-nova aesthetic.",
+  "repository": "https://github.com/dm4H/Calm-ly",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/calm-ly-1.png",
+      "alt": "Calm-ly screenshot 1"
+    },
+    {
+      "src": "/assets/img/themes/calm-ly-2.png",
+      "alt": "Calm-ly screenshot 2"
+    }
+  ],
+  "tags": [
+    "clean",
+    "dark",
+    "rounded",
+    "simple"
+  ],
+  "submitterRole": "author",
+  "status": "published",
+  "catalogIndex": 175,
+  "submittedBy": "dm4H",
+  "stats": {
+    "stars": 0,
+    "updatedAt": "2026-12-21T12:12:41Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/49792548?v=4",
+    "accessible": true
+  }
+}
