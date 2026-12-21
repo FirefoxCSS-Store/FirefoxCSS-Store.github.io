@@ -170,15 +170,22 @@ function parseUrl(value, label) {
 
 function extractScreenshotUrls(value) {
   const urls = new Set()
-  const markdownUrl = /!?\[[^\]]*\]\((https?:\/\/[^)\s]+)(?:\s+"[^"]*")?\)/g
+  const markdownImageUrl = /!\[[^\]]*\]\((https?:\/\/[^)\s]+)(?:\s+"[^"]*")?\)/g
+  const htmlImageUrl = /<img\b[^>]*\bsrc=["'](https?:\/\/[^"']+)["'][^>]*>/gi
   const rawUrl = /https?:\/\/[^\s<>)"'\]]+/g
 
-  for (const match of value.matchAll(markdownUrl)) {
+  for (const match of value.matchAll(markdownImageUrl)) {
     urls.add(cleanUrl(match[1]))
   }
 
-  for (const match of value.matchAll(rawUrl)) {
-    urls.add(cleanUrl(match[0]))
+  for (const match of value.matchAll(htmlImageUrl)) {
+    urls.add(cleanUrl(match[1]))
+  }
+
+  if (urls.size === 0) {
+    for (const match of value.matchAll(rawUrl)) {
+      urls.add(cleanUrl(match[0]))
+    }
   }
 
   const screenshotUrls = [...urls].filter(Boolean)
