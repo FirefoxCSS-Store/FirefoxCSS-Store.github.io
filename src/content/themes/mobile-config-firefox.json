@@ -1,0 +1,33 @@
+{
+  "title": "mobile-config-firefox",
+  "slug": "mobile-config-firefox",
+  "description": "This is designed for using Firefox on mobile GNU/Linux devices; in particular, those with a smartphone form factor.",
+  "repository": "https://gitlab.com/postmarketOS/mobile-config-firefox",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/mobile-config-firefox-1.png",
+      "alt": "mobile-config-firefox screenshot 1"
+    },
+    {
+      "src": "/assets/img/themes/mobile-config-firefox-2.png",
+      "alt": "mobile-config-firefox screenshot 2"
+    },
+    {
+      "src": "/assets/img/themes/mobile-config-firefox-3.png",
+      "alt": "mobile-config-firefox screenshot 3"
+    }
+  ],
+  "tags": [
+    "mobile"
+  ],
+  "submitterRole": "user",
+  "status": "candidate",
+  "catalogIndex": 100496,
+  "submittedBy": "ethanc8",
+  "stats": {
+    "stars": 28,
+    "updatedAt": "2024-10-27T09:39:01.884Z",
+    "ownerAvatar": "https://gitlab.com/uploads/-/system/group/avatar/2182527/logo_outline.png?v=1747962614",
+    "accessible": true
+  }
+}
