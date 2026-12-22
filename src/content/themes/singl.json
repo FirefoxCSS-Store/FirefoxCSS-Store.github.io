@@ -1,0 +1,39 @@
+{
+  "title": "singl",
+  "slug": "singl",
+  "description": "A Firefox userChrome tweak for small screens. There's no separate address bar. Double-click a tab, and the address bar opens in that tab's place. Press Enter and it's gone again, leaving just the tabs. That frees one whole toolbar row for the page.",
+  "repository": "https://github.com/since-ninety-two/singl",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/singl-1.png",
+      "alt": "singl screenshot 1"
+    },
+    {
+      "src": "/assets/img/themes/singl-2.png",
+      "alt": "singl screenshot 2"
+    },
+    {
+      "src": "/assets/img/themes/singl-3.png",
+      "alt": "singl screenshot 3"
+    }
+  ],
+  "tags": [
+    "compact",
+    "light",
+    "minimal",
+    "minimalistic",
+    "one-liner",
+    "oneline",
+    "simple"
+  ],
+  "submitterRole": "author",
+  "status": "published",
+  "catalogIndex": 176,
+  "submittedBy": "since-ninety-two",
+  "stats": {
+    "stars": 0,
+    "updatedAt": "2026-12-22T13:48:23Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/68167998?v=4",
+    "accessible": true
+  }
+}
