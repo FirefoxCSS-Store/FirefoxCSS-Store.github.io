@@ -1,0 +1,25 @@
+{
+  "title": "Photon Australis Updated",
+  "slug": "photon-australis-updated",
+  "description": "it is a userChrome based on wavefox really simple just wanted to revive a famous old userChrome Photon Australis",
+  "repository": "https://github.com/bbqbacon/Photon-Australis-Updated",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/photon-australis-updated-1.png",
+      "alt": "Photon Australis Updated screenshot 1"
+    }
+  ],
+  "tags": [
+    "dark theme light theme australis photon"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100504,
+  "submittedBy": "bbqbacon",
+  "stats": {
+    "stars": 1,
+    "updatedAt": "2026-12-21T15:34:32Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/174588865?v=4",
+    "accessible": true
+  }
+}
