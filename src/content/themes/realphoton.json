@@ -1,0 +1,31 @@
+{
+  "title": "RealPhoton",
+  "slug": "realphoton",
+  "description": "CSS to restore the Firefox Photon design with greater fidelity than \"low-quality\" (if one could even call them that) alternatives like the \"Lepton-Photon-Style\" theme.",
+  "repository": "https://github.com/mwebsite/RealPhoton",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/realphoton-1.png",
+      "alt": "RealPhoton screenshot 1"
+    },
+    {
+      "src": "/assets/img/themes/realphoton-2.png",
+      "alt": "RealPhoton screenshot 2"
+    }
+  ],
+  "tags": [
+    "anti-nova",
+    "photon",
+    "userchrome-css"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100506,
+  "submittedBy": "mwebsite",
+  "stats": {
+    "stars": 0,
+    "updatedAt": "2026-12-20T05:08:09Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/190720445?v=4",
+    "accessible": true
+  }
+}
