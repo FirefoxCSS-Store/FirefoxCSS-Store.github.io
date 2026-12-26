@@ -19,12 +19,12 @@
     "userchrome-css"
   ],
   "submitterRole": "author",
-  "status": "candidate",
-  "catalogIndex": 100506,
+  "status": "published",
+  "catalogIndex": 178,
   "submittedBy": "mwebsite",
   "stats": {
     "stars": 0,
-    "updatedAt": "2026-12-20T05:08:09Z",
+    "updatedAt": "2026-12-26T08:47:06Z",
     "ownerAvatar": "https://avatars.githubusercontent.com/u/190720445?v=4",
     "accessible": true
   }
