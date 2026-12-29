@@ -1,0 +1,44 @@
+{
+  "title": "Photon Australis Updated",
+  "slug": "photon-australis-updated-511",
+  "description": "i have a repo on the site it think the screenshot of the userChrome dosen't fit and it looks bad can it be fixed please to this?\n\nplus some more screenshots for the repo",
+  "repository": "https://github.com/bbqbacon/Photon-Australis-Updated",
+  "screenshots": [
+    {
+      "src": "/assets/img/themes/photon-australis-updated-511-1.png",
+      "alt": "Photon Australis Updated screenshot 1"
+    },
+    {
+      "src": "/assets/img/themes/photon-australis-updated-511-2.png",
+      "alt": "Photon Australis Updated screenshot 2"
+    },
+    {
+      "src": "/assets/img/themes/photon-australis-updated-511-3.png",
+      "alt": "Photon Australis Updated screenshot 3"
+    },
+    {
+      "src": "/assets/img/themes/photon-australis-updated-511-4.png",
+      "alt": "Photon Australis Updated screenshot 4"
+    },
+    {
+      "src": "/assets/img/themes/photon-australis-updated-511-5.png",
+      "alt": "Photon Australis Updated screenshot 5"
+    }
+  ],
+  "tags": [
+    "australis",
+    "dark",
+    "light",
+    "photon"
+  ],
+  "submitterRole": "author",
+  "status": "candidate",
+  "catalogIndex": 100511,
+  "submittedBy": "bbqbacon",
+  "stats": {
+    "stars": 1,
+    "updatedAt": "2026-12-28T23:09:54Z",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/174588865?v=4",
+    "accessible": true
+  }
+}
